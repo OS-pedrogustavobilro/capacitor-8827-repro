@@ -1,0 +1,13 @@
+{
+  "name": "capacitor-8827-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproduction app for ionic-team/capacitor issue 8827",
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}
